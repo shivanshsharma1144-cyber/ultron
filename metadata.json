@@ -1,0 +1,6 @@
+{
+  "name": "Ultron",
+  "description": "Personal AI voice assistant powered by Gemini Live API with local wake-word listening and Android device control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

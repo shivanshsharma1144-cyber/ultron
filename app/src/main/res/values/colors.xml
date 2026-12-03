@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ultron_black">#FF060709</color>
+    <color name="ultron_obsidian">#FF0E1015</color>
+    <color name="ultron_crimson">#FFE50914</color>
+    <color name="ultron_icon_bg">#FF090A0E</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

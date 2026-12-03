@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Ultron</string>
+    <string name="brand_ultron">ULTRON</string>
+    <string name="brand_subtitle">NEURAL VOICE INTERFACE</string>
+    <string name="cd_mic_button">Activate Ultron voice listening</string>
+    <string name="cd_stop_listening">Stop listening</string>
+    <string name="cd_stop_speaking">Stop speaking</string>
+    <string name="cd_listen_again">Listen again</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_clear_chat">Clear conversation</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_stop_recording">Stop screen recording</string>
+    <string name="input_placeholder">Message Ultron or say \"Ultron\"…</string>
+    <string name="notif_channel_wake_name">Ultron Wake Listening</string>
+    <string name="notif_channel_wake_desc">Active when Ultron is listening for the wake phrase or voice commands</string>
+    <string name="notif_channel_capture_name">Ultron Screen Capture</string>
+    <string name="notif_channel_capture_desc">Active while Ultron records or captures the screen with your consent</string>
+    <string name="notif_action_stop_listening">Stop Listening</string>
+    <string name="notif_action_ask_ultron">Talk Now</string>
+    <string name="notif_action_stop_recording">Stop Recording</string>
+</resources>
